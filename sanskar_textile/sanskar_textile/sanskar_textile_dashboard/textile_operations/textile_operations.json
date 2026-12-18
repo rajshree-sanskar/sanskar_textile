@@ -1,0 +1,96 @@
+{
+ "docstatus": 0,
+ "idx": 0,
+ "modified": "2026-12-01 10:35:46.989378",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "module": "Sanskar Textile",
+ "doctype": "Dashboard",
+ "name": "Textile Operations",
+ "dashboard_name": "Textile Operations",
+ "is_standard": 1,
+ "is_default": 0,
+ "cards": [
+  {
+   "card": "Sales Order Value"
+  },
+  {
+   "card": "Orders to Deliver"
+  },
+  {
+   "card": "Invoices Outstanding"
+  },
+  {
+   "card": "Completed Work Orders"
+  },
+  {
+   "card": "Pieces Produced"
+  },
+  {
+   "card": "Machine Hours"
+  },
+  {
+   "card": "Garment Pieces in Stock"
+  },
+  {
+   "card": "Stock Value"
+  },
+  {
+   "card": "Second Quality Pieces"
+  },
+  {
+   "card": "Fabric Pass Rate"
+  },
+  {
+   "card": "Machines Needing Attention"
+  },
+  {
+   "card": "Cartons Awaiting Recount"
+  },
+  {
+   "card": "Active Employees"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "Weekly Order Booking",
+   "width": "Half"
+  },
+  {
+   "chart": "Weekly Production Output",
+   "width": "Half"
+  },
+  {
+   "chart": "Sales by Customer",
+   "width": "Half"
+  },
+  {
+   "chart": "Sales Invoice Status",
+   "width": "Half"
+  },
+  {
+   "chart": "Top SKUs by Sales Value",
+   "width": "Half"
+  },
+  {
+   "chart": "Job Cards by Operation",
+   "width": "Half"
+  },
+  {
+   "chart": "Machine Hours by Workstation",
+   "width": "Half"
+  },
+  {
+   "chart": "Workstation Status",
+   "width": "Half"
+  },
+  {
+   "chart": "Fabric Inspection Result",
+   "width": "Half"
+  },
+  {
+   "chart": "Purchase Spend by Supplier",
+   "width": "Half"
+  }
+ ]
+}

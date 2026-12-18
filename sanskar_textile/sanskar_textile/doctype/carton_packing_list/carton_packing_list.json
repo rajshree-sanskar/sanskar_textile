@@ -1,0 +1,209 @@
+{
+ "doctype": "DocType",
+ "name": "Carton Packing List",
+ "module": "Sanskar Textile",
+ "custom": 0,
+ "istable": 0,
+ "issingle": 0,
+ "is_submittable": 0,
+ "engine": "InnoDB",
+ "editable_grid": 1,
+ "track_changes": 1,
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "CPL-.YYYY.-.####",
+   "default": "CPL-.YYYY.-.####",
+   "hidden": 1
+  },
+  {
+   "fieldname": "barcode",
+   "label": "Barcode",
+   "fieldtype": "Data",
+   "read_only": 1,
+   "no_copy": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "sales_order",
+   "label": "Sales Order",
+   "fieldtype": "Link",
+   "options": "Sales Order",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "delivery_note",
+   "label": "Delivery Note",
+   "fieldtype": "Link",
+   "options": "Delivery Note"
+  },
+  {
+   "fieldname": "customer",
+   "label": "Customer",
+   "fieldtype": "Link",
+   "options": "Customer",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "outlet",
+   "label": "Ship-to Outlet",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "cb",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "carton_no",
+   "label": "Carton No",
+   "fieldtype": "Int",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "packing_type",
+   "label": "Packing Type",
+   "fieldtype": "Select",
+   "options": "Size Run\nSingle Size\nEmployee Kit"
+  },
+  {
+   "fieldname": "label_type",
+   "label": "Label / Ticket",
+   "fieldtype": "Select",
+   "options": "Care Label + Price Ticket\nCarton Label (GS1-128)\nHanger Ticket"
+  },
+  {
+   "fieldname": "sb",
+   "label": "Contents",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "items",
+   "label": "Contents",
+   "fieldtype": "Table",
+   "options": "Carton Packing Item"
+  },
+  {
+   "fieldname": "sb2",
+   "label": "Weight Check",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_qty",
+   "label": "Total Pieces",
+   "fieldtype": "Int",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "expected_weight_kg",
+   "label": "Expected Weight (kg)",
+   "fieldtype": "Float",
+   "precision": "2"
+  },
+  {
+   "fieldname": "actual_weight_kg",
+   "label": "Actual Weight (kg)",
+   "fieldtype": "Float",
+   "precision": "2"
+  },
+  {
+   "fieldname": "cb2",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "weight_variance_pct",
+   "label": "Variance %",
+   "fieldtype": "Float",
+   "read_only": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "recount_done",
+   "label": "Recount Done",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Packed\nRecount Needed\nBooked",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  }
+ ],
+ "field_order": [
+  "naming_series",
+  "barcode",
+  "sales_order",
+  "delivery_note",
+  "customer",
+  "outlet",
+  "cb",
+  "carton_no",
+  "packing_type",
+  "label_type",
+  "sb",
+  "items",
+  "sb2",
+  "total_qty",
+  "expected_weight_kg",
+  "actual_weight_kg",
+  "cb2",
+  "weight_variance_pct",
+  "recount_done",
+  "status"
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "autoname": "naming_series:",
+ "title_field": "outlet",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Manufacturing Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Manufacturing User",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  }
+ ],
+ "default_print_format": "Carton Packing Label",
+ "modified": "2026-11-18 19:00:00.000000"
+}

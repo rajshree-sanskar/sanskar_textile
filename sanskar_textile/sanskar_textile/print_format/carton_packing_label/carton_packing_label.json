@@ -1,0 +1,12 @@
+{
+ "doctype": "Print Format",
+ "name": "Carton Packing Label",
+ "module": "Sanskar Textile",
+ "doc_type": "Carton Packing List",
+ "standard": "Yes",
+ "custom_format": 1,
+ "print_format_type": "Jinja",
+ "disabled": 0,
+ "default_print_language": "en",
+ "modified": "2026-11-18 18:00:00.000000"
+}

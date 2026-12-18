@@ -1,0 +1,261 @@
+{
+ "doctype": "DocType",
+ "name": "Four-Point Fabric Inspection",
+ "module": "Sanskar Textile",
+ "custom": 0,
+ "istable": 0,
+ "issingle": 0,
+ "is_submittable": 1,
+ "engine": "InnoDB",
+ "editable_grid": 1,
+ "track_changes": 1,
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "FI-.YYYY.-.#####",
+   "default": "FI-.YYYY.-.#####",
+   "hidden": 1
+  },
+  {
+   "fieldname": "inspection_type",
+   "label": "Inspection Type",
+   "fieldtype": "Select",
+   "options": "Incoming\nFinished Fabric",
+   "default": "Incoming",
+   "reqd": 1
+  },
+  {
+   "fieldname": "inspection_date",
+   "label": "Date",
+   "fieldtype": "Date",
+   "reqd": 1,
+   "default": "Today",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "company",
+   "label": "Company",
+   "fieldtype": "Link",
+   "options": "Company"
+  },
+  {
+   "fieldname": "sb1",
+   "label": "",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "item_code",
+   "label": "Fabric Item",
+   "fieldtype": "Link",
+   "options": "Item",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "batch_no",
+   "label": "Roll / Batch",
+   "fieldtype": "Link",
+   "options": "Batch",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "supplier",
+   "label": "Supplier",
+   "fieldtype": "Link",
+   "options": "Supplier"
+  },
+  {
+   "fieldname": "reference_name",
+   "label": "Reference (legacy)",
+   "fieldtype": "Data",
+   "hidden": 1
+  },
+  {
+   "fieldname": "work_order",
+   "label": "Work Order",
+   "fieldtype": "Link",
+   "options": "Work Order",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "stock_entry",
+   "label": "Stock Entry",
+   "fieldtype": "Link",
+   "options": "Stock Entry"
+  },
+  {
+   "fieldname": "purchase_receipt",
+   "label": "Purchase Receipt",
+   "fieldtype": "Link",
+   "options": "Purchase Receipt"
+  },
+  {
+   "fieldname": "delivery_note",
+   "label": "Delivery Note",
+   "fieldtype": "Link",
+   "options": "Delivery Note",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "cb1",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "length_yards",
+   "label": "Roll Length (yd)",
+   "fieldtype": "Float",
+   "mandatory_depends_on": "eval:doc.item_code && doc.batch_no"
+  },
+  {
+   "fieldname": "width_inch",
+   "label": "Width (inch)",
+   "fieldtype": "Float",
+   "mandatory_depends_on": "eval:doc.item_code && doc.batch_no"
+  },
+  {
+   "fieldname": "gsm_actual",
+   "label": "GSM (actual)",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "shrinkage_pct",
+   "label": "Shrinkage %",
+   "fieldtype": "Percent"
+  },
+  {
+   "fieldname": "shade",
+   "label": "Shade",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "sb2",
+   "label": "Four-Point Defects",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "defects",
+   "label": "Defects",
+   "fieldtype": "Table",
+   "options": "Fabric Defect Point"
+  },
+  {
+   "fieldname": "sb3",
+   "label": "Result",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_points",
+   "label": "Total Points",
+   "fieldtype": "Int",
+   "read_only": 1
+  },
+  {
+   "fieldname": "points_per_100_sqyd",
+   "label": "Points / 100 sq yd",
+   "fieldtype": "Float",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "max_points_allowed",
+   "label": "Max Points Allowed / 100 sq yd",
+   "fieldtype": "Float",
+   "default": "40"
+  },
+  {
+   "fieldname": "result",
+   "label": "Result",
+   "fieldtype": "Select",
+   "options": "\nPass\nFail",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "label": "Amended From",
+   "fieldtype": "Link",
+   "options": "Four-Point Fabric Inspection",
+   "read_only": 1,
+   "no_copy": 1
+  }
+ ],
+ "field_order": [
+  "naming_series",
+  "inspection_type",
+  "inspection_date",
+  "company",
+  "sb1",
+  "item_code",
+  "batch_no",
+  "supplier",
+  "work_order",
+  "stock_entry",
+  "purchase_receipt",
+  "delivery_note",
+  "reference_name",
+  "cb1",
+  "length_yards",
+  "width_inch",
+  "gsm_actual",
+  "shrinkage_pct",
+  "shade",
+  "sb2",
+  "defects",
+  "sb3",
+  "total_points",
+  "points_per_100_sqyd",
+  "max_points_allowed",
+  "result",
+  "amended_from"
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Manufacturing Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Quality Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1
+  }
+ ],
+ "autoname": "naming_series:",
+ "search_fields": "item_code,batch_no,supplier",
+ "modified": "2026-11-18 17:00:00.000000"
+}

@@ -1,0 +1,26 @@
+<style>
+.cl{border:2px solid #000;padding:10px 12px;font-family:Arial,Helvetica,sans-serif;font-size:11px;color:#000;width:100%}
+.cl h2{margin:0;font-size:16px;letter-spacing:1px}.cl .sub{font-size:10px;color:#444;margin-bottom:6px}
+.cl table{width:100%;border-collapse:collapse}.cl td,.cl th{border:1px solid #000;padding:3px 5px;vertical-align:top}
+.cl th{background:#eee;text-align:left}.cl .k{width:22%;font-weight:bold;background:#f6f6f6}
+.cl .bc{text-align:center;padding:6px 0}.cl .bc svg{width:75%;height:80px}.cl .big{font-size:22px;font-weight:bold}
+</style>
+{% set dn = frappe.db.get_value("Delivery Note", doc.delivery_note, ["posting_date","po_no","company"], as_dict=True) if doc.delivery_note else None %}
+<div class="cl">
+<table style="border:0"><tr><td style="border:0;width:70%"><h2>CARTON PACKING LABEL</h2><div class="sub">{{ dn.company if dn else "" }}</div></td>
+<td style="border:0;text-align:right"><div class="big">Carton {{ doc.carton_no }}</div><div class="sub">{{ doc.packing_type }} | {{ doc.label_type }}</div></td></tr></table>
+<div class="bc"><svg data-barcode-value="{{ doc.barcode or doc.name }}" data-options='{"format":"CODE128","displayValue":true,"fontSize":14,"height":60}'></svg></div>
+<table>
+<tr><td class="k">Packing List</td><td>{{ doc.name }}</td><td class="k">Status</td><td>{{ doc.status }}</td></tr>
+<tr><td class="k">Customer</td><td colspan="3">{{ doc.customer }}</td></tr>
+<tr><td class="k">Ship-to Outlet</td><td colspan="3"><b>{{ doc.outlet }}</b></td></tr>
+<tr><td class="k">Sales Order</td><td>{{ doc.sales_order }}</td><td class="k">Delivery Note</td><td>{{ doc.delivery_note }}{% if dn %} ({{ frappe.format(dn.posting_date, {"fieldtype": "Date"}) }}){% endif %}</td></tr>
+{% if dn and dn.po_no %}<tr><td class="k">Customer PO</td><td colspan="3">{{ dn.po_no }}</td></tr>{% endif %}
+</table>
+<br>
+<table><tr><th style="width:8%">No.</th><th>Style / Item</th><th style="width:12%">Size</th><th style="width:16%">Colour</th><th style="width:10%;text-align:right">Qty</th></tr>
+{% for r in doc.items %}<tr><td>{{ loop.index }}</td><td>{{ r.item_code }}</td><td>{{ r.size }}</td><td>{{ r.colour }}</td><td style="text-align:right">{{ r.qty }}</td></tr>{% endfor %}
+<tr><td colspan="4" style="text-align:right"><b>Total pieces</b></td><td style="text-align:right"><b>{{ doc.total_qty }}</b></td></tr></table>
+<br>
+<table><tr><td class="k">Expected weight</td><td>{{ doc.expected_weight_kg }} kg</td><td class="k">Actual weight</td><td>{{ doc.actual_weight_kg }} kg</td><td class="k">Variance</td><td>{{ doc.weight_variance_pct }} %</td></tr></table>
+</div>

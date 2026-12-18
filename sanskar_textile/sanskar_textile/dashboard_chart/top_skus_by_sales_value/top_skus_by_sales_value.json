@@ -1,0 +1,27 @@
+{
+ "docstatus": 0,
+ "idx": 0,
+ "modified": "2026-11-05 16:47:44.897097",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "module": "Sanskar Textile",
+ "doctype": "Dashboard Chart",
+ "name": "Top SKUs by Sales Value",
+ "chart_name": "Top SKUs by Sales Value",
+ "chart_type": "Report",
+ "report_name": "SKU Sales Analysis",
+ "x_field": "item_name",
+ "type": "Bar",
+ "filters_json": "{\"limit\": 10}",
+ "is_public": 1,
+ "is_standard": 1,
+ "timeseries": 0,
+ "use_report_chart": 0,
+ "y_axis": [
+  {
+   "y_field": "amount",
+   "color": "#00838f"
+  }
+ ],
+ "color": "#00838f"
+}

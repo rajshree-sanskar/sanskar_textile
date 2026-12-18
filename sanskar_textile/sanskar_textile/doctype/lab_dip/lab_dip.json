@@ -1,0 +1,176 @@
+{
+ "doctype": "DocType",
+ "name": "Lab Dip",
+ "module": "Sanskar Textile",
+ "custom": 0,
+ "istable": 0,
+ "issingle": 0,
+ "is_submittable": 0,
+ "engine": "InnoDB",
+ "editable_grid": 1,
+ "track_changes": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "owner": "Administrator",
+ "modified": "2026-11-29 18:12:24.728534",
+ "fields": [
+  {
+   "fieldname": "order_type",
+   "label": "Order Type",
+   "fieldtype": "Select",
+   "options": "Outside Customer\nInternal",
+   "reqd": 1,
+   "default": "Outside Customer",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "customer",
+   "label": "Customer",
+   "fieldtype": "Link",
+   "options": "Customer",
+   "depends_on": "eval:doc.order_type=='Outside Customer'",
+   "in_standard_filter": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "internal_unit",
+   "label": "Internal Unit / Profit Centre",
+   "fieldtype": "Link",
+   "options": "Cost Center",
+   "depends_on": "eval:doc.order_type=='Internal'"
+  },
+  {
+   "fieldname": "swatch_ref",
+   "label": "Swatch / Shade Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "c1",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shade_name",
+   "label": "Shade Name",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_standard_filter": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "fabric_item",
+   "label": "Fabric",
+   "fieldtype": "Link",
+   "options": "Item"
+  },
+  {
+   "fieldname": "recipe",
+   "label": "Dye Recipe (dyes / chemicals, % owf)",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "attempt",
+   "label": "Attempt No",
+   "fieldtype": "Int",
+   "default": "1"
+  },
+  {
+   "fieldname": "s2",
+   "label": "Result",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "delta_e",
+   "label": "Delta E vs swatch",
+   "fieldtype": "Float",
+   "precision": "2",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Developing\nApproved\nRejected",
+   "default": "Developing",
+   "in_standard_filter": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "c2",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "approved_on",
+   "label": "Approved On",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "redo_of",
+   "label": "Redo Of",
+   "fieldtype": "Link",
+   "options": "Lab Dip"
+  },
+  {
+   "fieldname": "remarks",
+   "label": "Remarks",
+   "fieldtype": "Small Text"
+  }
+ ],
+ "field_order": [
+  "order_type",
+  "customer",
+  "internal_unit",
+  "swatch_ref",
+  "c1",
+  "shade_name",
+  "fabric_item",
+  "recipe",
+  "attempt",
+  "s2",
+  "delta_e",
+  "status",
+  "c2",
+  "approved_on",
+  "redo_of",
+  "remarks"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Manufacturing Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "Quality Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1
+  }
+ ],
+ "autoname": "LD-.####",
+ "title_field": "shade_name",
+ "search_fields": "customer,shade_name"
+}

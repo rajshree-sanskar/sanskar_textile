@@ -1,0 +1,41 @@
+{
+ "docstatus": 0,
+ "idx": 0,
+ "modified": "2026-11-05 16:47:44.897097",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "module": "Sanskar Textile",
+ "doctype": "Report",
+ "name": "SKU Production Summary",
+ "report_name": "SKU Production Summary",
+ "ref_doctype": "Work Order",
+ "report_type": "Script Report",
+ "is_standard": "Yes",
+ "disabled": 0,
+ "add_total_row": 0,
+ "prepared_report": 0,
+ "filters": [
+  {
+   "fieldname": "item_group",
+   "label": "Item Group",
+   "fieldtype": "Link",
+   "options": "Item Group"
+  },
+  {
+   "fieldname": "limit",
+   "label": "Top N",
+   "fieldtype": "Int"
+  }
+ ],
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Manufacturing Manager"
+  },
+  {
+   "role": "Manufacturing User"
+  }
+ ]
+}

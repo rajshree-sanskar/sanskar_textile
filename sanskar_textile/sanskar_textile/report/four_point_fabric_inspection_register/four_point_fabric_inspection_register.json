@@ -1,0 +1,61 @@
+{
+ "docstatus": 0,
+ "idx": 0,
+ "modified": "2026-11-24 11:10:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "module": "Sanskar Textile",
+ "doctype": "Report",
+ "name": "Four-Point Fabric Inspection Register",
+ "report_name": "Four-Point Fabric Inspection Register",
+ "ref_doctype": "Four-Point Fabric Inspection",
+ "report_type": "Script Report",
+ "is_standard": "Yes",
+ "disabled": 0,
+ "add_total_row": 0,
+ "prepared_report": 0,
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From Date",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To Date",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "inspection_type",
+   "label": "Type",
+   "fieldtype": "Select",
+   "options": "\nIncoming\nFinished Fabric"
+  },
+  {
+   "fieldname": "result",
+   "label": "Result",
+   "fieldtype": "Select",
+   "options": "\nPass\nFail"
+  },
+  {
+   "fieldname": "work_order",
+   "label": "Work Order",
+   "fieldtype": "Link",
+   "options": "Work Order"
+  }
+ ],
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Manufacturing Manager"
+  },
+  {
+   "role": "Manufacturing User"
+  },
+  {
+   "role": "Quality Manager"
+  }
+ ]
+}

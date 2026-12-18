@@ -1,0 +1,20 @@
+{
+ "doctype": "Dock",
+ "name": "sanskar_textile",
+ "app": "sanskar_textile",
+ "standard": 1,
+ "user": "",
+ "docstatus": 0,
+ "idx": 0,
+ "items": [
+  {
+   "doctype": "Dock Item",
+   "added": 0,
+   "hidden": 0,
+   "icon": "factory",
+   "link_type": "Sidebar",
+   "link_to": "Textile",
+   "title": "Textile"
+  }
+ ]
+}

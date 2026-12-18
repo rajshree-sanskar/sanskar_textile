@@ -1,0 +1,27 @@
+{
+ "docstatus": 0,
+ "idx": 0,
+ "modified": "2026-11-05 16:47:44.897097",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "module": "Sanskar Textile",
+ "doctype": "Dashboard Chart",
+ "name": "Machine Hours by Workstation",
+ "chart_name": "Machine Hours by Workstation",
+ "chart_type": "Report",
+ "report_name": "Workstation Utilisation",
+ "x_field": "workstation",
+ "type": "Bar",
+ "filters_json": "{\"limit\": 12}",
+ "is_public": 1,
+ "is_standard": 1,
+ "timeseries": 0,
+ "use_report_chart": 0,
+ "y_axis": [
+  {
+   "y_field": "hours",
+   "color": "#ef6c00"
+  }
+ ],
+ "color": "#ef6c00"
+}

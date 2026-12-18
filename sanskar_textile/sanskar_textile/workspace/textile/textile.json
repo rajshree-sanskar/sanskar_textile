@@ -1,0 +1,863 @@
+{
+ "docstatus": 0,
+ "idx": 0,
+ "modified": "2026-12-09 17:03:17.783678",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "module": "Sanskar Textile",
+ "doctype": "Workspace",
+ "name": "Textile",
+ "label": "Textile",
+ "title": "Textile",
+ "app": "sanskar_textile",
+ "public": 1,
+ "standard": 1,
+ "type": "Workspace",
+ "icon": "factory",
+ "sequence_id": 30.0,
+ "for_user": "",
+ "parent_page": "",
+ "is_hidden": 0,
+ "hide_custom": 0,
+ "content": "[{\"id\": \"tx0038\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Textile Operations Dashboard\", \"col\": 3}}, {\"id\": \"tx0039\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Work Order\", \"col\": 3}}, {\"id\": \"tx0040\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Job Card\", \"col\": 3}}, {\"id\": \"tx0041\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Four-Point Fabric Inspection\", \"col\": 3}}, {\"id\": \"tx0044\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Stock Balance\", \"col\": 3}}, {\"id\": \"hg001\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"hg002\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Sales &amp; cash</b></span>\", \"col\": 12}}, {\"id\": \"hg003\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Sales Order Value\", \"col\": 4}}, {\"id\": \"hg004\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Orders to Deliver\", \"col\": 4}}, {\"id\": \"hg005\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Invoices Outstanding\", \"col\": 4}}, {\"id\": \"hg006\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Production</b></span>\", \"col\": 12}}, {\"id\": \"hg007\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Completed Work Orders\", \"col\": 4}}, {\"id\": \"hg008\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Pieces Produced\", \"col\": 4}}, {\"id\": \"hg009\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Machine Hours\", \"col\": 4}}, {\"id\": \"hg010\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Stock</b></span>\", \"col\": 12}}, {\"id\": \"hg011\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Garment Pieces in Stock\", \"col\": 4}}, {\"id\": \"hg012\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Stock Value\", \"col\": 4}}, {\"id\": \"hg013\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Second Quality Pieces\", \"col\": 4}}, {\"id\": \"hg014\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Quality</b></span>\", \"col\": 12}}, {\"id\": \"hg015\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Fabric Pass Rate\", \"col\": 4}}, {\"id\": \"hg018\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Floor</b></span>\", \"col\": 12}}, {\"id\": \"hg020\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Machines Needing Attention\", \"col\": 4}}, {\"id\": \"hg023\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Cartons Awaiting Recount\", \"col\": 4}}, {\"id\": \"hg024\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Active Employees\", \"col\": 4}}, {\"id\": \"hg025\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"hg026\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Orders, output and cash</b></span>\", \"col\": 12}}, {\"id\": \"hg027\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Weekly Order Booking\", \"col\": 6}}, {\"id\": \"hg028\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Weekly Production Output\", \"col\": 6}}, {\"id\": \"hg029\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Sales by Customer\", \"col\": 6}}, {\"id\": \"hg030\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Sales Invoice Status\", \"col\": 6}}, {\"id\": \"hg031\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Products and stock</b></span>\", \"col\": 12}}, {\"id\": \"hg032\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Top SKUs by Sales Value\", \"col\": 6}}, {\"id\": \"hg034\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Job Cards by Operation\", \"col\": 6}}, {\"id\": \"hg035\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Machine Hours by Workstation\", \"col\": 6}}, {\"id\": \"hg036\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\"><b>Quality, floor and purchasing</b></span>\", \"col\": 12}}, {\"id\": \"hg040\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Workstation Status\", \"col\": 6}}, {\"id\": \"hg041\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Fabric Inspection Result\", \"col\": 6}}, {\"id\": \"hg042\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Purchase Spend by Supplier\", \"col\": 6}}, {\"id\": \"hg043\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"tx0029\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h5\\\">Modules &amp; Reports</span>\", \"col\": 12}}, {\"id\": \"mod001\", \"type\": \"card\", \"data\": {\"card_name\": \"Planning & Development\", \"col\": 4}}, {\"id\": \"mod011\", \"type\": \"card\", \"data\": {\"card_name\": \"Garment Sampling & Orders\", \"col\": 4}}, {\"id\": \"mod002\", \"type\": \"card\", \"data\": {\"card_name\": \"Procurement\", \"col\": 4}}, {\"id\": \"mod003\", \"type\": \"card\", \"data\": {\"card_name\": \"Subcontracting\", \"col\": 4}}, {\"id\": \"mod004\", \"type\": \"card\", \"data\": {\"card_name\": \"Production\", \"col\": 4}}, {\"id\": \"mod005\", \"type\": \"card\", \"data\": {\"card_name\": \"Dyeing Job Work & Warp Knitting\", \"col\": 4}}, {\"id\": \"mod006\", \"type\": \"card\", \"data\": {\"card_name\": \"Quality\", \"col\": 4}}, {\"id\": \"mod007\", \"type\": \"card\", \"data\": {\"card_name\": \"Dispatch & Billing\", \"col\": 4}}, {\"id\": \"mod008\", \"type\": \"card\", \"data\": {\"card_name\": \"SKU & Sales Analysis\", \"col\": 4}}, {\"id\": \"mod009\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 4}}, {\"id\": \"mod010\", \"type\": \"card\", \"data\": {\"card_name\": \"Masters\", \"col\": 4}}]",
+ "roles": [],
+ "custom_blocks": [],
+ "quick_lists": [],
+ "links": [
+  {
+   "type": "Card Break",
+   "label": "Planning & Development",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 5,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Item",
+   "link_type": "DocType",
+   "link_to": "Item",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "BOM",
+   "link_type": "DocType",
+   "link_to": "BOM",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Item Attribute",
+   "link_type": "DocType",
+   "link_to": "Item Attribute",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Sales Order",
+   "link_type": "DocType",
+   "link_to": "Sales Order",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Production Plan",
+   "link_type": "DocType",
+   "link_to": "Production Plan",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Garment Sampling & Orders",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 8,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Opportunity",
+   "link_type": "DocType",
+   "link_to": "Opportunity",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Quotation",
+   "link_type": "DocType",
+   "link_to": "Quotation",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "BOM",
+   "link_type": "DocType",
+   "link_to": "BOM",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Sales Order",
+   "link_type": "DocType",
+   "link_to": "Sales Order",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Production Plan",
+   "link_type": "DocType",
+   "link_to": "Production Plan",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Work Order",
+   "link_type": "DocType",
+   "link_to": "Work Order",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Subcontracting Order",
+   "link_type": "DocType",
+   "link_to": "Subcontracting Order",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Subcontracting Receipt",
+   "link_type": "DocType",
+   "link_to": "Subcontracting Receipt",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Procurement",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 5,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Supplier",
+   "link_type": "DocType",
+   "link_to": "Supplier",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Purchase Order",
+   "link_type": "DocType",
+   "link_to": "Purchase Order",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Purchase Receipt",
+   "link_type": "DocType",
+   "link_to": "Purchase Receipt",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Purchase Invoice",
+   "link_type": "DocType",
+   "link_to": "Purchase Invoice",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Material Request",
+   "link_type": "DocType",
+   "link_to": "Material Request",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Subcontracting",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 3,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Subcontracting BOM",
+   "link_type": "DocType",
+   "link_to": "Subcontracting BOM",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Subcontracting Order",
+   "link_type": "DocType",
+   "link_to": "Subcontracting Order",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Subcontracting Receipt",
+   "link_type": "DocType",
+   "link_to": "Subcontracting Receipt",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Production",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 8,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Work Order",
+   "link_type": "DocType",
+   "link_to": "Work Order",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Job Card",
+   "link_type": "DocType",
+   "link_to": "Job Card",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Stock Entry",
+   "link_type": "DocType",
+   "link_to": "Stock Entry",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Routing",
+   "link_type": "DocType",
+   "link_to": "Routing",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0,
+   "label": "Plant Floor",
+   "link_type": "DocType",
+   "link_to": "Plant Floor"
+  },
+  {
+   "type": "Link",
+   "label": "Workstation",
+   "link_type": "DocType",
+   "link_to": "Workstation",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Operation",
+   "link_type": "DocType",
+   "link_to": "Operation",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Employee",
+   "link_type": "DocType",
+   "link_to": "Employee",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Dyeing Job Work & Warp Knitting",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 7,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0,
+   "label": "Subcontracting Inward Order",
+   "link_type": "DocType",
+   "link_to": "Subcontracting Inward Order"
+  },
+  {
+   "type": "Link",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0,
+   "label": "Lab Dip",
+   "link_type": "DocType",
+   "link_to": "Lab Dip"
+  },
+  {
+   "type": "Link",
+   "hidden": 0,
+   "is_query_report": 1,
+   "link_count": 0,
+   "onboard": 0,
+   "label": "Dyeing Batch Plan",
+   "link_type": "Report",
+   "link_to": "Dyeing Batch Plan"
+  },
+  {
+   "type": "Link",
+   "hidden": 0,
+   "is_query_report": 1,
+   "link_count": 0,
+   "onboard": 0,
+   "label": "Job Work Reconciliation",
+   "link_type": "Report",
+   "link_to": "Job Work Reconciliation"
+  },
+  {
+   "type": "Link",
+   "hidden": 0,
+   "is_query_report": 1,
+   "link_count": 0,
+   "onboard": 0,
+   "label": "Faulty and FOB Register",
+   "link_type": "Report",
+   "link_to": "Faulty and FOB Register"
+  },
+  {
+   "type": "Link",
+   "hidden": 0,
+   "is_query_report": 1,
+   "link_count": 0,
+   "onboard": 0,
+   "label": "Beam Genealogy",
+   "link_type": "Report",
+   "link_to": "Beam Genealogy"
+  },
+  {
+   "type": "Link",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0,
+   "label": "Non Conformance",
+   "link_type": "DocType",
+   "link_to": "Non Conformance"
+  },
+  {
+   "type": "Card Break",
+   "label": "Quality",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 5,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Four-Point Fabric Inspection",
+   "link_type": "DocType",
+   "link_to": "Four-Point Fabric Inspection",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Batch",
+   "link_type": "DocType",
+   "link_to": "Batch",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Quality Inspection",
+   "link_type": "DocType",
+   "link_to": "Quality Inspection",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Four-Point Fabric Inspection Register",
+   "link_type": "Report",
+   "link_to": "Four-Point Fabric Inspection Register",
+   "hidden": 0,
+   "is_query_report": 1,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Roll Traceability",
+   "link_type": "Report",
+   "link_to": "Roll Traceability",
+   "hidden": 0,
+   "is_query_report": 1,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Dispatch & Billing",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 4,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Customer",
+   "link_type": "DocType",
+   "link_to": "Customer",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Delivery Note",
+   "link_type": "DocType",
+   "link_to": "Delivery Note",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Sales Invoice",
+   "link_type": "DocType",
+   "link_to": "Sales Invoice",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Payment Entry",
+   "link_type": "DocType",
+   "link_to": "Payment Entry",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "SKU & Sales Analysis",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 5,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "SKU Production Summary",
+   "link_type": "Report",
+   "link_to": "SKU Production Summary",
+   "hidden": 0,
+   "is_query_report": 1,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "SKU Sales Analysis",
+   "link_type": "Report",
+   "link_to": "SKU Sales Analysis",
+   "hidden": 0,
+   "is_query_report": 1,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Sales by Product Line",
+   "link_type": "Report",
+   "link_to": "Sales by Product Line",
+   "hidden": 0,
+   "is_query_report": 1,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Sales by Colour",
+   "link_type": "Report",
+   "link_to": "Sales by Colour",
+   "hidden": 0,
+   "is_query_report": 1,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Vertical Sales Summary",
+   "link_type": "Report",
+   "link_to": "Vertical Sales Summary",
+   "hidden": 0,
+   "is_query_report": 1,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Reports",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 6,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Production by Vertical",
+   "link_type": "Report",
+   "link_to": "Production by Vertical",
+   "hidden": 0,
+   "is_query_report": 1,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Workstation Utilisation",
+   "link_type": "Report",
+   "link_to": "Workstation Utilisation",
+   "hidden": 0,
+   "is_query_report": 1,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Employee Job Card Productivity",
+   "link_type": "Report",
+   "link_to": "Employee Job Card Productivity",
+   "hidden": 0,
+   "is_query_report": 1,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Stock by Plant",
+   "link_type": "Report",
+   "link_to": "Stock by Plant",
+   "hidden": 0,
+   "is_query_report": 1,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Stock Balance",
+   "link_type": "Report",
+   "link_to": "Stock Balance",
+   "hidden": 0,
+   "is_query_report": 1,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Work Order Summary",
+   "link_type": "Report",
+   "link_to": "Work Order Summary",
+   "hidden": 0,
+   "is_query_report": 1,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Masters",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 6,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Warehouse",
+   "link_type": "DocType",
+   "link_to": "Warehouse",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Workstation Type",
+   "link_type": "DocType",
+   "link_to": "Workstation Type",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Item Group",
+   "link_type": "DocType",
+   "link_to": "Item Group",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Designation",
+   "link_type": "DocType",
+   "link_to": "Designation",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Department",
+   "link_type": "DocType",
+   "link_to": "Department",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "UOM",
+   "link_type": "DocType",
+   "link_to": "UOM",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  }
+ ],
+ "number_cards": [
+  {
+   "label": "Sales Order Value",
+   "number_card_name": "Sales Order Value"
+  },
+  {
+   "label": "Orders to Deliver",
+   "number_card_name": "Orders to Deliver"
+  },
+  {
+   "label": "Invoices Outstanding",
+   "number_card_name": "Invoices Outstanding"
+  },
+  {
+   "label": "Completed Work Orders",
+   "number_card_name": "Completed Work Orders"
+  },
+  {
+   "label": "Pieces Produced",
+   "number_card_name": "Pieces Produced"
+  },
+  {
+   "label": "Machine Hours",
+   "number_card_name": "Machine Hours"
+  },
+  {
+   "label": "Garment Pieces in Stock",
+   "number_card_name": "Garment Pieces in Stock"
+  },
+  {
+   "label": "Stock Value",
+   "number_card_name": "Stock Value"
+  },
+  {
+   "label": "Second Quality Pieces",
+   "number_card_name": "Second Quality Pieces"
+  },
+  {
+   "label": "Fabric Pass Rate",
+   "number_card_name": "Fabric Pass Rate"
+  },
+  {
+   "label": "Machines Needing Attention",
+   "number_card_name": "Machines Needing Attention"
+  },
+  {
+   "label": "Cartons Awaiting Recount",
+   "number_card_name": "Cartons Awaiting Recount"
+  },
+  {
+   "label": "Active Employees",
+   "number_card_name": "Active Employees"
+  }
+ ],
+ "charts": [
+  {
+   "label": "Weekly Order Booking",
+   "chart_name": "Weekly Order Booking"
+  },
+  {
+   "label": "Weekly Production Output",
+   "chart_name": "Weekly Production Output"
+  },
+  {
+   "label": "Sales by Customer",
+   "chart_name": "Sales by Customer"
+  },
+  {
+   "label": "Sales Invoice Status",
+   "chart_name": "Sales Invoice Status"
+  },
+  {
+   "label": "Top SKUs by Sales Value",
+   "chart_name": "Top SKUs by Sales Value"
+  },
+  {
+   "label": "Job Cards by Operation",
+   "chart_name": "Job Cards by Operation"
+  },
+  {
+   "label": "Machine Hours by Workstation",
+   "chart_name": "Machine Hours by Workstation"
+  },
+  {
+   "label": "Workstation Status",
+   "chart_name": "Workstation Status"
+  },
+  {
+   "label": "Fabric Inspection Result",
+   "chart_name": "Fabric Inspection Result"
+  },
+  {
+   "label": "Purchase Spend by Supplier",
+   "chart_name": "Purchase Spend by Supplier"
+  }
+ ],
+ "shortcuts": [
+  {
+   "label": "Textile Operations Dashboard",
+   "type": "Dashboard",
+   "link_to": "Textile Operations"
+  },
+  {
+   "label": "Work Order",
+   "type": "DocType",
+   "link_to": "Work Order",
+   "doc_view": "List"
+  },
+  {
+   "label": "Job Card",
+   "type": "DocType",
+   "link_to": "Job Card",
+   "doc_view": "List"
+  },
+  {
+   "label": "Four-Point Fabric Inspection",
+   "type": "DocType",
+   "link_to": "Four-Point Fabric Inspection",
+   "doc_view": "List"
+  },
+  {
+   "label": "Stock Balance",
+   "type": "Report",
+   "link_to": "Stock Balance",
+   "report_ref_doctype": "Stock Ledger Entry"
+  }
+ ]
+}

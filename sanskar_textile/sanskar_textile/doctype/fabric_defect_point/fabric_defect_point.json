@@ -1,0 +1,52 @@
+{
+ "doctype": "DocType",
+ "name": "Fabric Defect Point",
+ "module": "Sanskar Textile",
+ "custom": 0,
+ "istable": 1,
+ "issingle": 0,
+ "is_submittable": 0,
+ "engine": "InnoDB",
+ "editable_grid": 1,
+ "track_changes": 1,
+ "fields": [
+  {
+   "fieldname": "defect",
+   "label": "Defect",
+   "fieldtype": "Link",
+   "options": "Quality Inspection Parameter",
+   "in_list_view": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "defect_size_inch",
+   "label": "Defect Size (inch)",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "points",
+   "label": "Points",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "read_only": 1,
+   "description": "Auto: <=3\" =1, <=6\" =2, <=9\" =3, >9\" =4"
+  },
+  {
+   "fieldname": "remarks",
+   "label": "Remarks",
+   "fieldtype": "Data"
+  }
+ ],
+ "field_order": [
+  "defect",
+  "defect_size_inch",
+  "points",
+  "remarks"
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "owner": "Administrator",
+ "permissions": []
+}
